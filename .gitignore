@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Locust output (generated watermarked images)
+output_images/
+
+# Runtime files the load balancers and scalers write while running
+data/request_count.txt
+data/response_time.txt
+data/latency_*.txt
+data/backend_count.json
+data/scaling_log_*.csv
+scaling_log_*.csv
+/spawn_times.csv
+*_stats*.csv
+!results/**/*.csv
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Never commit the report
+report/
+*.pdf
