@@ -22,7 +22,7 @@ def main():
                 out_file.write(response.content)
             print(f"✅ Output saved to: {args.output}")
         else:
-            print(f"❌ Request failed with status code {response.status_code}: {response.text}")
+            print(f"Request failed with status code {response.status_code}: {response.text}")
 
 if __name__ == '__main__':
     main()
