@@ -20,7 +20,7 @@ def main():
         if response.status_code == 200:
             with open(args.output, 'wb') as out_file:
                 out_file.write(response.content)
-            print(f"✅ Output saved to: {args.output}")
+            print(f"Output saved to: {args.output}")
         else:
             print(f"Request failed with status code {response.status_code}: {response.text}")
 
